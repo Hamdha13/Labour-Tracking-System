@@ -1,0 +1,6 @@
+{
+  "name": "OCS Labour Tracker",
+  "description": "Real-Time Shop Floor Labour Tracking & Costing System for OCS Engineering & Construction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
